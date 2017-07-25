@@ -13,5 +13,5 @@ XFF is a base (empty) file format which can be extended in all directions and be
 
 ## Technical Stuff
 Each specification will contain pseudo-Java code to show the structure of the file header.
-Here is a table of the used data types (borrowed from [This informative website](https://gamedevelopment.tutsplus.com/tutorials/create-custom-binary-file-formats-for-your-games-data--gamedev-206):
+Here is a table of the used data types (borrowed from [This informative website](https://gamedevelopment.tutsplus.com/tutorials/create-custom-binary-file-formats-for-your-games-data--gamedev-206):)
 
