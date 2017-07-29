@@ -73,7 +73,8 @@ And together this file is collectively names XFF 2.0, or XPK (eXtensible PacKage
 This file supports ZLib-compressing image data as well as generic data, and supports sound data with 8, 16, and 32-bit samples.
 
 Using a bit of work the formats could potentially be separated from the XFF 2.0 file (.xff), to make new files named respectively to their data formats:
-* .XPK for data
+* .XPK for storing other files
+* .XDAT for generic data
 * .XSND for sound
 * .XIMG for images
 * and others
