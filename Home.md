@@ -35,4 +35,13 @@ Now that that is out of the way, here is the basic file header so you know what 
       length U32
     }
 
+Here is the equivalent Java program (for example):
+
+    class HEADER
+    {
+      public int signature; //U24
+      public int version; //U8
+      public long length; //U32
+    }
+
 The structures for the different files will be give. in the other wiki pages.
