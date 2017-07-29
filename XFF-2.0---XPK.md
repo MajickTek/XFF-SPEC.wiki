@@ -68,4 +68,4 @@ With everything put together, the pseudocode will be like this:
       data       U8[dataLength]
     }
 
-And together this file is collectively names XFF 2.0, or XPK (eXtensible PacKage)
+And together this file is collectively names XFF 2.0, or XPK (eXtensible PacKage).
