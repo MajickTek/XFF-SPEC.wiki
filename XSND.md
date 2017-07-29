@@ -30,3 +30,16 @@ Let's have a look:
     }
 
 That is the long sound format. The if statements tell the format what to do for different sound encodings.
+
+But we're not done yet. We have to add to the FILE structure:
+
+    FILE
+    {
+      header HEADER
+      imageCount U16
+      imageList IMAGE[imageCount]
+      soundCount U16
+      soundList SOUND[soundCount]
+    }
+
+You may wonder why all the seemingly separate formats tie together. This is because they are separate formats extending off of one format, and together they will become XFF 2.0. More on this in another article.
