@@ -44,4 +44,4 @@ Here is the equivalent Java program (for example):
       public long length; //U32
     }
 
-The structures for the different files will be give. in the other wiki pages.
+The structures for the different files will be give. in the other wiki pages. Not all files will have their equivalent Java classes like the one above.
