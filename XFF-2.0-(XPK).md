@@ -82,3 +82,4 @@ Using a bit of work the formats could potentially be separated from the XFF 2.0 
 A video format could be created by embedding multiple images into a file (the images being compressed with ZLib).
 Sound would also be embedded in the file.
 A graphical program could play through all the images and play back the sound at the same time, and it would look like a video.
+In fact, this is how basic video formats work!
