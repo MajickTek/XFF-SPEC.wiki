@@ -1,0 +1,1 @@
+You can find info [here](https://gamedevelopment.tutsplus.com/tutorials/how-to-read-and-write-binary-data-for-your-custom-file-formats--gamedev-12159?_ga=2.194701806.2145213045.1509305174-34166256.1509305174) about reading and writing this data.
